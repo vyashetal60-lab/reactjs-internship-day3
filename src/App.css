@@ -1,0 +1,25 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  text-align: center;
+}
+
+header {
+  background-color: #4caf50;
+  color: white;
+  padding: 15px;
+}
+
+div {
+  margin: 20px;
+}
+
+ul {
+  list-style: none;
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  padding: 10px;
+}
